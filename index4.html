@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venda de produtos</title>
+    <script src="script.js"></script>
+</head>
+<body>
+    <h1>Venda de produtos</h1>
+
+    <label for="n1">Valor do produto: </label>
+    <input type="text" id="n1"> <br>
+
+    <label for="n2">Quantidade: </label>
+    <input type="text" id="n2"> <br>
+
+    <input type="radio" id="debito" name="pagamento" value="debito" checked>
+    <label for="debito">Débito</label> <br>
+
+    <input type="radio" id="pix" name="pagamento" value="pix">
+    <label for="pix">Pix</label> <br>
+
+    <input type="radio" id="credito" name="pagamento" value="credito">
+    <label for="credito">Crédito</label> <br>
+
+    <p>O total a pagar é: R$ <span id="valorFinal"></span></p>
+    <p>O desconto total é: <span id="valorDesconto"></span></p>
+    <p>A forma de pagamento escolhida é: <span id="formaPagamentoFinal"></span></p>
+
+    <button onclick="produtos_descontos()"> Calcular </button>
+
+    <a href="index5.html" target="_blank"> Exercício 4 </a>
+
+</body>
+</html>
